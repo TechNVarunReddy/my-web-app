@@ -1,5 +1,19 @@
 # my-web-app
 
+My personal portfolio site, built with [Next.js](https://nextjs.org) and Tailwind CSS.
+
+## Make it yours
+
+All personal content lives in **`src/data/profile.ts`**: name, role, tagline, about text,
+skills, email, social links and a list of featured projects. Edit that file; the page
+layout in `src/app/page.tsx` reads everything from it.
+
+The **Projects** section loads your public, non-fork GitHub repositories (newest first,
+up to six) and refreshes about once an hour. If GitHub can't be reached, it shows the
+`featured` list from `profile.ts` instead. Set `pinFeatured: true` to always show your
+featured projects first. Add a description and topics to a repo on GitHub to have them
+appear on its card.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
